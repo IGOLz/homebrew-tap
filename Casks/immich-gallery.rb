@@ -1,6 +1,6 @@
 cask "immich-gallery" do
-  version "0.7.3"
-  sha256 "615469704c3fe589f293daf1e4195ada68b0a5f75a14f5aafcec4380d8a52678"
+  version "0.7.4"
+  sha256 "a69022712b7d469c7c7d28b6408d7b1f20a95403453b5b610a44a073ee58afe5"
 
   url "https://github.com/IGOLz/ImmichGallery/releases/download/v#{version}/ImmichGallery-#{version}.dmg"
   name "Immich Gallery"
